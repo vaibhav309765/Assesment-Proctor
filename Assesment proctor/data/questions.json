@@ -1,0 +1,84 @@
+{
+  "questions": [
+    {
+      "id": "q-two-sum-01",
+      "title": "Two Sum",
+      "difficulty": "Easy",
+      "timeLimitMinutes": 15,
+      "language": "JavaScript / TypeScript / Python / Java / C++",
+      "prompt": "Given an array of integers `nums` and an integer `target`, return indices of the two numbers such that they add up to `target`.",
+      "examples": [
+        {
+          "input": "nums = [2, 7, 11, 15], target = 9",
+          "output": "[0, 1]",
+          "explanation": "Because nums[0] + nums[1] == 9, we return [0, 1]."
+        }
+      ],
+      "constraints": [
+        "2 <= nums.length <= 10^4",
+        "-10^9 <= nums[i] <= 10^9",
+        "Only one valid answer exists."
+      ],
+      "starterCode": "function twoSum(nums, target) {\n  // TODO: Return [i, j]\n  return [];\n}\n",
+      "starterCodeByLanguage": {
+        "javascript": "function twoSum(nums, target) {\n  // TODO: Return [i, j]\n  return [];\n}\n",
+        "typescript": "function twoSum(nums: number[], target: number): number[] {\n  // TODO: Return [i, j]\n  return [];\n}\n",
+        "python": "def two_sum(nums, target):\n    # TODO: Return [i, j]\n    return []\n"
+      },
+      "entryFunction": {
+        "js": "twoSum",
+        "python": "two_sum"
+      },
+      "testCases": [
+        {
+          "id": "tc-1",
+          "name": "Basic pair at start",
+          "args": [
+            [
+              2,
+              7,
+              11,
+              15
+            ],
+            9
+          ],
+          "expected": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "tc-2",
+          "name": "Pair in middle",
+          "args": [
+            [
+              3,
+              2,
+              4
+            ],
+            6
+          ],
+          "expected": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "tc-3",
+          "name": "Duplicate numbers",
+          "args": [
+            [
+              3,
+              3
+            ],
+            6
+          ],
+          "expected": [
+            0,
+            1
+          ]
+        }
+      ]
+    }
+  ]
+}
